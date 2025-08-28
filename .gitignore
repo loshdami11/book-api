@@ -1,0 +1,3 @@
+__pycache__/
+book-env/
+*.sqlite3
