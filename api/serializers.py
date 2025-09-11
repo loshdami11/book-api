@@ -15,9 +15,10 @@ class BookSerializer(serializers.ModelSerializer):  # refactored
         fields = '__all__'
 
 
+
 class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = (
-            'id', 'first_name', 'last_name', 'email', 'is_active', 'is_staff',
+             'id', 'first_name', 'last_name', 'email', 'is_active', 'is_staff',
             )
